@@ -3,7 +3,6 @@
 
 <p align="center">
   <a href="mailto:hoatranthai2112@gmail.com"><img src="https://img.shields.io/badge/Email-hoatranthai2112%40gmail.com-0A66C2?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/hoatranthai2112"><img src="https://img.shields.io/badge/GitHub-hoatranthai2112-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/hoatran2112"><img src="https://img.shields.io/badge/LinkedIn-hoatran2112-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
@@ -54,4 +53,3 @@ Analyzes customer behavior to identify meaningful user groups, growth patterns, 
 ![NLP](https://img.shields.io/badge/NLP-00897B?style=flat-square)
 ![LLMs](https://img.shields.io/badge/LLMs-111827?style=flat-square)
 ![SHAP](https://img.shields.io/badge/SHAP-FFB000?style=flat-square)
-
