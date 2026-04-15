@@ -21,8 +21,6 @@ My work centers on transforming raw data into reliable pipelines, clear dashboar
 Personalized recommendation system based on user-item interaction patterns, supporting product discovery and improving user engagement through more relevant suggestions.
 
 
----
-
 ### [customer-growth](https://github.com/hoatranthai2112/customer-growth)
 
 Analyzes customer behavior to identify meaningful user groups, growth patterns, and signals that can support business decisions.
@@ -57,4 +55,3 @@ Analyzes customer behavior to identify meaningful user groups, growth patterns, 
 ![LLMs](https://img.shields.io/badge/LLMs-111827?style=flat-square)
 ![SHAP](https://img.shields.io/badge/SHAP-FFB000?style=flat-square)
 
----
